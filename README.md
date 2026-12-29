@@ -12,7 +12,7 @@
 
 <a href="https://trendshift.io/developers/153" target="_blank"><img src="https://trendshift.io/api/badge/developers/153" alt="binarywang | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
 
-![Metrics](./github-metrics.svg?v=fe399e6cf4425fde760908cc35f39c7fadc011d3)
+![Metrics](./github-metrics.svg?v=f27a37ced44ab920ae3a029f40b86250507521f7)
 
 ![stats](https://github-readme-stats.shion.dev/api?username=binarywang)
 
